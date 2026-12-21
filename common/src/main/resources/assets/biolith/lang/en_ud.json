@@ -1,0 +1,24 @@
+{
+  "modmenu.descriptionTranslation.biolith":        "sǝᴉʇᴉꞁᴉʇn uoᴉʇɐɹǝuǝᵷ pꞁɹoʍ ,sɹǝɯɹoɟɐɹɹǝ⟘",
+  "fml.menu.mods.info.description.biolith":        "sǝᴉʇᴉꞁᴉʇn uoᴉʇɐɹǝuǝᵷ pꞁɹoʍ ,sɹǝɯɹoɟɐɹɹǝ⟘",
+  "neoforge.screen.mods.info.description.biolith": "sǝᴉʇᴉꞁᴉʇn uoᴉʇɐɹǝuǝᵷ pꞁɹoʍ ,sɹǝɯɹoɟɐɹɹǝ⟘",
+
+  "biolith.command.describe.header":               "sǝnꞁɐʌ ǝɯoᴉq",
+  "biolith.command.describe.biome.vanilla":        ":ǝɯoᴉq ɐʇɐp/ɐꞁꞁᴉuɐɅ ",
+  "biolith.command.describe.biome.terrablender":   ":ǝɯoᴉq ɹǝpuǝꞁᗺɐɹɹǝ⟘ ",
+  "biolith.command.describe.biome.moderner_beta":  ":ǝɯoᴉq ɐʇǝᗺ ɹǝuɹǝpoW ",
+  "biolith.command.describe.biome.replacement":    ":ǝɯoᴉq ʇuǝɯǝɔɐꞁdǝᴚ ",
+  "biolith.command.describe.biome.sub":            ":pǝʇɔǝꞁǝs ǝɯoᴉq-qnS ",
+  "biolith.command.describe.biome.nearest":        ":ʇsǝɹɐǝu ",
+  "biolith.command.describe.biome.none":           "(ǝuou)",
+  "biolith.command.describe.biome.scale":          "ǝꞁɐɔs",
+  "biolith.command.describe.nonPlayer":            "˙uoᴉʇᴉsod ɹo ʎʇᴉʇuǝ uɐ ǝpᴉʌoɹd ǝsɐǝꞁd ⸵ɹǝʎɐꞁd-uou sᴉ ɹǝꞁꞁɐƆ",
+  "biolith.command.describe.notOurs":              "˙ɥʇᴉꞁoᴉᗺ ʎq pǝᴉɟᴉpoɯ ʇou sᴉ uoᴉsuǝɯᴉp ʇǝᵷɹɐ⟘",
+  "biolith.command.help":                          ":suoᴉʇdo puɐɯɯoƆ\n  §9/biolith help§r oɟuᴉ puɐɯɯoɔ ɥʇᴉꞁoᴉᗺ -\n  §9/biolith describe§r oɟuᴉ ǝsᴉou puɐ ǝɯoᴉᗺ -",
+  "biolith.command.help.missing":                  "§e˙puɐɯɯoɔ pǝᴉɟᴉɔǝds ǝɥʇ ɹoɟ dꞁǝɥ ou sᴉ ǝɹǝɥ⟘",
+  "biolith.command.help.describe":                 "§9/biolith describe [at (<entity>|<position>)]§r uoᴉʇɔǝꞁǝs ǝɯoᴉq puɐ ǝsᴉou ʇnoqɐ uoᴉʇɐɯɹoɟuI -",
+  "biolith.command.hint":                          "§6(˙˙˙oɟuᴉ puɐɯɯoɔ ɹoɟ ,,§9/biolith help§6,, ʎɹ⟘)",
+  "biolith.world.minecraft.the_end":               "puƎ ǝɥ⟘",
+  "biolith.world.minecraft.the_nether":            "ɹǝɥʇǝN ǝɥ⟘",
+  "biolith.world.minecraft.overworld":             "pꞁɹoʍɹǝʌO"
+}
